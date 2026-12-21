@@ -8,6 +8,8 @@
 
 Vergleiche zwei Builds einer Electron-App und sieh, welche IPC-Kanäle, Preload-Bridge-Mitglieder, Fenstereinstellungen und Netzwerk-Hosts sich geändert haben, mit Datei und Zeile in beiden Builds.
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-maximilianfeix-hexvero-9315b218/badge.svg)](https://www.tensorblock.co/mcp/servers/github-maximilianfeix-hexvero-9315b218)
+
 [![CI](https://github.com/maximilianfeix/hexvero/actions/workflows/ci.yml/badge.svg)](https://github.com/maximilianfeix/hexvero/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/hexvero?style=flat-square&color=F2B84B&labelColor=1B1D21)](https://www.npmjs.com/package/hexvero)
 [![Node](https://img.shields.io/badge/node-%E2%89%A5%2022.12-F2B84B?style=flat-square&labelColor=1B1D21)](package.json)
