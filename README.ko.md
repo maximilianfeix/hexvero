@@ -8,6 +8,8 @@
 
 Electron 앱의 두 빌드를 비교해 어떤 IPC 채널, preload 브리지 멤버, 창 설정, 네트워크 호스트가 바뀌었는지 두 빌드의 파일과 줄 번호와 함께 확인합니다.
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-maximilianfeix-hexvero-9315b218/badge.svg)](https://www.tensorblock.co/mcp/servers/github-maximilianfeix-hexvero-9315b218)
+
 [![CI](https://github.com/maximilianfeix/hexvero/actions/workflows/ci.yml/badge.svg)](https://github.com/maximilianfeix/hexvero/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/hexvero?style=flat-square&color=F2B84B&labelColor=1B1D21)](https://www.npmjs.com/package/hexvero)
 [![Node](https://img.shields.io/badge/node-%E2%89%A5%2022.12-F2B84B?style=flat-square&labelColor=1B1D21)](package.json)
